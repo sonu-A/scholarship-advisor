@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="results-section">
+  <h2>Best matches for you</h2>
+
+  {% if scholarships %}
+    <p>Showing {{ scholarships|length }} scholarships that fit your profile.</p>
+
+    {% for s in scholarships %}
+      <article class="scholarship-card">
+        <h3>{{ s.name }}</h3>
+        <p class="tags">
+          {% for tag in s.tags %}
+            <span class="tag">{{ tag }}</span>
+          {% endfor %}
+        </p>
+        <p><strong>Provider:</strong> {{ s.provider_type | replace('_', ' ') | title }}</p>
+        <p><strong>Eligible levels:</strong> {{ s.level | join(', ') }}</p>
+        <p><strong>Streams:</strong> {{ s.stream | join(', ') }}</p>
+        <p><strong>Categories:</strong> {{ s.categories | join(', ') }}</p>
+        <p><strong>Min marks:</strong> {{ s.min_percentage }}%</p>
+        <p><strong>Max family income:</strong> ₹{{ s.max_family_income }}</p>
+        <p><strong>Approx. amount:</strong> ₹{{ s.amount_min }} – ₹{{ s.amount_max }} per year</p>
+        <p><strong>Deadline:</strong> {{ s.deadline }}</p>
+        <p><strong>Score (for debugging):</strong> {{ s.score }}</p>
+
+        <details>
+          <summary>View documents & how to apply</summary>
+          <p><strong>Common required documents:</strong></p>
+          <ul>
+            {% for d in s.documents %}
+              <li>{{ d }}</li>
+            {% endfor %}
+          </ul>
+          <p>
+            Check official notification and apply on:
+            <a href="{{ s.official_link }}" target="_blank">Official portal</a>
+          </p>
+        </details>
+      </article>
+    {% endfor %}
+  {% else %}
+    <p>No strong matches found. Try adjusting your level/field or check state/central portals like NSP.[web:31][web:35]</p>
+  {% endif %}
+
+  <a href="{{ url_for('home') }}" class="back-link">Search again</a>
+</section>
+{% endblock %}

@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="form-section">
+  <h2>Enter your details</h2>
+  <form action="{{ url_for('results') }}" method="post">
+
+    <label>State</label>
+    <select name="state" required>
+      <option value="">Select state</option>
+      <option>Telangana</option>
+      <option>Andhra Pradesh</option>
+      <option>Karnataka</option>
+      <option>Maharashtra</option>
+      <!-- add all states -->
+      <option>All India</option>
+    </select>
+
+    <label>City</label>
+    <input type="text" name="city" placeholder="Hyderabad">
+
+    <label>Age</label>
+    <input type="number" name="age" min="10" max="40" required>
+
+    <label>Current level</label>
+    <select name="level" required>
+      <option value="">Select level</option>
+      <option>School</option>
+      <option>Diploma</option>
+      <option>UG</option>
+      <option>PG</option>
+    </select>
+
+    <label>Recent percentage/CGPA (converted to %)</label>
+    <input type="number" name="percentage" min="0" max="100" required>
+
+    <label>Category</label>
+    <select name="category" required>
+      <option value="">Select category</option>
+      <option>General</option>
+      <option>OBC</option>
+      <option>SC</option>
+      <option>ST</option>
+      <option>EWS</option>
+      <option>Minority</option>
+      <option>Girl</option>
+      <option>PwD</option>
+      <option>Any</option>
+    </select>
+
+    <label>Annual family income (₹)</label>
+    <input type="number" name="income" min="0" step="1000" required>
+
+    <label>Field of study / goal</label>
+    <select name="stream" required>
+      <option value="">Select field</option>
+      <option>Engineering</option>
+      <option>Medical</option>
+      <option>Technical</option>
+      <option>Arts</option>
+      <option>Commerce</option>
+      <option>Any</option>
+    </select>
+
+    <button type="submit">Find scholarships</button>
+  </form>
+</section>
+{% endblock %}

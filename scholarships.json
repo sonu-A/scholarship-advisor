@@ -1,0 +1,75 @@
+[
+  {
+    "id": "nsp_postmatric_sc",
+    "name": "Post-Matric Scholarship for SC Students",
+    "provider_type": "central_govt",
+    "for_states": ["All India"],
+    "level": ["UG", "PG", "Diploma"],
+    "stream": ["Any"],
+    "categories": ["SC"],
+    "min_percentage": 0,
+    "max_family_income": 250000,
+    "amount_min": 3000,
+    "amount_max": 12000,
+    "deadline": "2026-01-31",
+    "popularity_score": "high",
+    "official_link": "https://scholarships.gov.in/",
+    "documents": [
+      "Aadhaar card",
+      "Caste certificate (SC)",
+      "Income certificate",
+      "Previous year mark sheet",
+      "Bank passbook",
+      "Domicile certificate"
+    ],
+    "tags": ["Need-based", "Category-based"]
+  },
+  {
+    "id": "aicte_pragati_girls",
+    "name": "AICTE Pragati Scholarship for Girls",
+    "provider_type": "central_govt",
+    "for_states": ["All India"],
+    "level": ["UG"],
+    "stream": ["Engineering", "Technical"],
+    "categories": ["Girl"],
+    "min_percentage": 0,
+    "max_family_income": 800000,
+    "amount_min": 30000,
+    "amount_max": 50000,
+    "deadline": "2026-10-31",
+    "popularity_score": "medium",
+    "official_link": "https://www.aicte-india.org/",
+    "documents": [
+      "Aadhaar card",
+      "Income certificate",
+      "Admission proof (1st year)",
+      "Previous qualification mark sheet",
+      "Bank passbook"
+    ],
+    "tags": ["Merit-based", "Need-based", "Girls"]
+  },
+  {
+    "id": "ffe_engineering",
+    "name": "Foundation For Excellence (FFE) Scholarship",
+    "provider_type": "private",
+    "for_states": ["All India"],
+    "level": ["UG"],
+    "stream": ["Engineering", "Medical"],
+    "categories": ["Any"],
+    "min_percentage": 70,
+    "max_family_income": 300000,
+    "amount_min": 25000,
+    "amount_max": 60000,
+    "deadline": "2026-09-30",
+    "popularity_score": "low",
+    "official_link": "https://ffe.org/",
+    "documents": [
+      "Aadhaar card",
+      "Income certificate",
+      "Admission letter",
+      "Entrance rank card",
+      "Previous marksheets"
+    ],
+    "tags": ["Merit-based", "Need-based", "Less-known"]
+  }
+]
